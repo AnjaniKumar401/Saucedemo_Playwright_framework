@@ -1,0 +1,8 @@
+{
+  "base_url": "https://www.saucedemo.com",
+  "browser": "chromium",
+  "headless": false,
+  "slow_mo": 250,
+  "default_timeout": 15000,
+  "viewport": { "width": 1366, "height": 768 }
+}
